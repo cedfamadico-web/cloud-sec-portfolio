@@ -1,0 +1,12 @@
+# Secrets and state: never commit
+*.pem
+*.key
+.env
+*.tfstate
+*.tfstate.*
+.terraform/
+*.tfvars
+crash.log
+# OS/editor
+.DS_Store
+*.swp
